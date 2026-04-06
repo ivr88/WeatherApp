@@ -130,7 +130,7 @@ extension WeatherViewController: CLLocationManagerDelegate {
 //MARK: - Настройка логики работы кнопки
 private extension WeatherViewController {
     func setupActions() {
-        weatherView.errorview.retryButton.addTarget(self, action: #selector(retryTapped),for: .touchUpInside)
+        weatherView.retryButton.addTarget(self, action: #selector(retryTapped),for: .touchUpInside)
     }
     
     @objc func retryTapped() {
